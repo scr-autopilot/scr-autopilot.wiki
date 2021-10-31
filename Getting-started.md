@@ -25,4 +25,6 @@
 ### Closing SCR-Autopilot
 To shutdown SCR-Autopilot, you just close the window that popped up when you started SCR-Autopilot.
 
-> Next: **[Using SCR-Autopilot](https://github.com/scr-autopilot/scr-autopilot/wiki/Using%20SCR-Autopilot)**
+
+
+> Next: **[Using SCR-Autopilot](https://github.com/scr-autopilot/scr-autopilot/wiki/Using-SCR-Autopilot)**
