@@ -1,0 +1,1 @@
+Something not working correctly? Reach out on [our Discord server](https://discord.gg/jtQ2R8cxWq).
