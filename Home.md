@@ -5,3 +5,5 @@ SCR-Autopilot is an open-source project written in Python that can autonomously 
 
 ## How it works?
 The script takes a screenshot of your screen, and it reads data from the screenshot locally. It is not modifying the Roblox client.
+
+> Next: **[Getting started](https://github.com/scr-autopilot/scr-autopilot/wiki/Getting-started)**
