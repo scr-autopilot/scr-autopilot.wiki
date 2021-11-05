@@ -1,13 +1,13 @@
 ## Settings
 Once you start SCR-Autopilot, you will be greeted with a couple of dialog boxes. You can find the explanation of them below.
 
-![Dialog box 1](https://i.imgur.com/AMHIH9l.png)
+![Dialog box 1](https://i.imgur.com/AMHIH9l.png)<br>
 Input your screen resolution ("fhd" for 1920x1080, "hd" for 1280×720). You can find out your screen resolution by going into Windows Settings > Display > Display resolution.
-![Dialog box 2](https://i.imgur.com/keVCuVP.png)
+![Dialog box 2](https://i.imgur.com/keVCuVP.png)<br>
 The maximum speed of the train SCR-Autopilot will be operating. If you want to change this value again, you need to restart the software.
-![Dialog box 3](https://i.imgur.com/saeszhe.png)
+![Dialog box 3](https://i.imgur.com/saeszhe.png)<br>
 If you select "Yes", when the train arrives at the terminus, it will automatically click the "Continue route" button in SCR when it is available. 
-![Dialog box 4](https://i.imgur.com/CqAADeZ.png)
+![Dialog box 4](https://i.imgur.com/CqAADeZ.png)<br>
 If you select "Yes", you will be able to control SCR-Autopilot from your smartphone when connected to the same network. Information on how to connect will be shown if you select "Yes".
 ## Driving with SCR-Autopilot
 1. Start SCR
