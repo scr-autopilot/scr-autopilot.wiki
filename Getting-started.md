@@ -16,12 +16,11 @@
 8. Unzip the downloaded file, and enter the folder
 9. Open `installer.py`
 10. Follow the instructions on your screen
-11. When you are done with the installation, you should see a new folder named `scr-autopilot`. You can move this folder where you want.
+11. When you are done with the installation, you should see a new folder named `scr-autopilot-main`. You can move this folder where you want.
 ## Opening & closing SCR-Autopilot
 ### Opening SCR-Autopilot
-1. Open the `scr-autopilot` folder
-2. In there, you will find another folder named `scr-autopilot-main` which you also open.
-3. Double-click on the `main.py` file and SCR-Autopilot should be running.
+1. Open the `scr-autopilot-main` folder
+2. Double-click on the `main.py` file and SCR-Autopilot should be running.
 ### Closing SCR-Autopilot
 To shutdown SCR-Autopilot, you just close the window that popped up when you started SCR-Autopilot.
 
