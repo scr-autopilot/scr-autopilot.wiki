@@ -42,6 +42,12 @@
 11. Open `installer.py`
 12. Follow the instructions on your screen
 13. When you are done with the installation, you should see a new folder named `scr-autopilot` that you can move where you want. This is the folder where your new installation of SCR-Autopilot is.
+## Uninstalling SCR-Autopilot
+1. Go to "Apps & features" by searching it in Windows
+2. Search for "Python" and uninstall it by clicking on it and clicking on the uninstall button
+3. Search for "Tesseract" and uninstall it by clicking on it and clicking on the uninstall button
+4. Search for "AutoHotkey" and uninstall it by clicking on it and clicking on the uninstall button
+5. Delete the old `scr-autopilot` folder, that you made while installing SCR-Autopilot
 ## Opening & closing SCR-Autopilot
 ### Opening SCR-Autopilot
 1. Open the `scr-autopilot-main` folder
