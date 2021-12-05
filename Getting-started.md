@@ -27,7 +27,7 @@
 6. Unzip the downloaded file, and enter the folder
 7. Open `installer.py`
 8. Follow the instructions on your screen
-9. When you are done with the installation, you should see a new folder named `scr-autopilot` that you can move where you want. This is the folder where your new installation of SCR-Autopilot is.
+9. When you are done with the installation, you should see a new folder named `scr-autopilot-main` that you can move where you want. This is the folder where your new installation of SCR-Autopilot is.
 ### Upgrading from v0.3.1 and older
 1. Go to "Apps & features" by searching it in Windows
 2. Search for "SCR-Autopilot" and uninstall it
@@ -41,7 +41,7 @@
 10. Unzip the downloaded file, and enter the folder
 11. Open `installer.py`
 12. Follow the instructions on your screen
-13. When you are done with the installation, you should see a new folder named `scr-autopilot` that you can move where you want. This is the folder where your new installation of SCR-Autopilot is.
+13. When you are done with the installation, you should see a new folder named `scr-autopilot-main` that you can move where you want. This is the folder where your new installation of SCR-Autopilot is.
 ## Uninstalling SCR-Autopilot
 1. Go to "Apps & features" by searching it in Windows
 2. Search for "Python" and uninstall it by clicking on it and clicking on the uninstall button
