@@ -17,6 +17,7 @@ If you select "Yes", when the train arrives at the terminus, it will automatical
 <br>
 If you select "Yes", you will be able to control SCR-Autopilot from your smartphone when connected to the same network. Information on how to connect will be shown if you select "Yes".
 ## Driving with SCR-Autopilot
+**It's recommended to use SCR-Autopilot on private servers. If you don't have it, you can request an invite to one on the [Discord server](https://discord.gg/jtQ2R8cxWq).**
 1. Start SCR
 2. Select a train and a route
 3. When you are ready to drive, click the red button that is on your screen to engage SCR-Autopilot and then click anywhere in Roblox
