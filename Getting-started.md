@@ -13,7 +13,7 @@
 5. After done, you can close the window.
 6. Go to https://github.com/scr-autopilot/installer
 7. Click on the `Code` button and then click `Download ZIP`
-8. Unzip the downloaded file, and enter the folder
+8. Unzip (**extract**) the downloaded file, and enter the folder
 9. Open `installer.py`
 10. Follow the instructions on your screen
 11. When you are done with the installation, you should see a new folder named `scr-autopilot-main`. You can move this folder where you want.
